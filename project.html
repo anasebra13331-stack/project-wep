@@ -1,0 +1,1763 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <title>دليل سياحي عالمي - Travel Guide</title>
+  <script src="/_sdk/element_sdk.js"></script>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      height: 100%;
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+      -ms-text-size-adjust: 100%;
+    }
+
+    body {
+      box-sizing: border-box;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Tahoma, Geneva, Verdana, Arial, sans-serif;
+      background: linear-gradient(to bottom, #faf8f5 0%, #f0ebe3 100%);
+      color: #2c1810;
+      overflow-x: hidden;
+      height: 100%;
+      min-height: 100%;
+      margin: 0;
+      padding: 0;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    /* النافبار */
+    .navbar {
+      background: linear-gradient(135deg, #8b4513 0%, #a0522d 100%);
+      padding: 20px 0;
+      box-shadow: 0 4px 20px rgba(139, 69, 19, 0.3);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 2px solid #d4a574;
+    }
+
+    .navbar-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .navbar-brand {
+      color: white;
+      font-size: 28px;
+      font-weight: bold;
+      text-decoration: none;
+      cursor: pointer;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    }
+
+    .navbar-menu {
+      display: flex;
+      gap: 30px;
+      list-style: none;
+      flex-wrap: wrap;
+    }
+
+    .navbar-menu li a {
+      color: white;
+      text-decoration: none;
+      font-size: 18px;
+      transition: opacity 0.3s ease;
+      padding: 5px 10px;
+      cursor: pointer;
+      display: inline-block;
+    }
+
+    .navbar-menu li a:hover,
+    .navbar-menu li a.active {
+      opacity: 0.8;
+      text-decoration: underline;
+    }
+
+    /* المحتوى الرئيسي */
+    .main-content {
+      min-height: 600px;
+      padding-bottom: 40px;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 40px 20px;
+    }
+
+    /* صفحة الرئيسية - Hero Section */
+    .hero-section {
+      text-align: center;
+      padding: 80px 20px;
+      background: linear-gradient(135deg, #8b4513 0%, #cd853f 100%);
+      color: white;
+      border-radius: 20px;
+      margin-bottom: 40px;
+      box-shadow: 0 20px 60px rgba(139, 69, 19, 0.4);
+      border: 1px solid rgba(212, 165, 116, 0.3);
+    }
+
+    .hero-title {
+      font-size: 48px;
+      margin-bottom: 20px;
+      font-weight: bold;
+      text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+    }
+
+    .hero-subtitle {
+      font-size: 22px;
+      margin-bottom: 30px;
+      opacity: 0.95;
+      line-height: 1.6;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      background: #d2691e;
+      background: -webkit-linear-gradient(135deg, #d2691e 0%, #cd853f 100%);
+      background: linear-gradient(135deg, #d2691e 0%, #cd853f 100%);
+      color: white;
+      padding: 15px 40px;
+      border: none;
+      border-radius: 50px;
+      font-size: 18px;
+      font-weight: bold;
+      cursor: pointer;
+      -webkit-transition: transform 0.3s ease, box-shadow 0.3s ease;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      text-decoration: none;
+      display: inline-block;
+      -webkit-box-shadow: 0 4px 15px rgba(210, 105, 30, 0.5);
+      box-shadow: 0 4px 15px rgba(210, 105, 30, 0.5);
+      -webkit-tap-highlight-color: transparent;
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+      user-select: none;
+    }
+
+    .btn-primary:hover {
+      -webkit-transform: translateY(-3px);
+      transform: translateY(-3px);
+      -webkit-box-shadow: 0 10px 30px rgba(210, 105, 30, 0.6);
+      box-shadow: 0 10px 30px rgba(210, 105, 30, 0.6);
+      background: #cd853f;
+      background: -webkit-linear-gradient(135deg, #cd853f 0%, #daa520 100%);
+      background: linear-gradient(135deg, #cd853f 0%, #daa520 100%);
+    }
+
+    .btn-primary:active {
+      -webkit-transform: translateY(-1px);
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: white;
+      padding: 15px 40px;
+      border: 2px solid white;
+      border-radius: 50px;
+      font-size: 18px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s ease;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    /* قسم المميزات */
+    .features-section {
+      margin: 60px 0;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 42px;
+      margin-bottom: 50px;
+      color: #8b4513;
+      font-weight: bold;
+    }
+
+    .features-grid {
+      display: grid;
+      display: -ms-grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      -ms-grid-columns: 1fr 30px 1fr 30px 1fr;
+    }
+
+    @supports not (display: grid) {
+      .features-grid {
+        display: flex;
+        flex-wrap: wrap;
+        margin: -15px;
+      }
+      .feature-card {
+        flex: 1 1 280px;
+        margin: 15px;
+      }
+    }
+
+    .feature-card {
+      background: white;
+      padding: 40px 30px;
+      border-radius: 20px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(139, 69, 19, 0.1);
+      transition: all 0.3s ease;
+      border: 1px solid #f0ebe3;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 20px 50px rgba(210, 105, 30, 0.2);
+      border-color: #d2691e;
+    }
+
+    .feature-icon {
+      font-size: 60px;
+      margin-bottom: 20px;
+    }
+
+    .feature-title {
+      font-size: 24px;
+      margin-bottom: 15px;
+      color: #d2691e;
+      font-weight: bold;
+    }
+
+    .feature-description {
+      font-size: 16px;
+      color: #6b5444;
+      line-height: 1.6;
+    }
+
+    /* صفحة الوجهات */
+    .search-filter-section {
+      margin-bottom: 40px;
+    }
+
+    .search-box {
+      max-width: 600px;
+      margin: 0 auto 30px;
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 15px 20px;
+      font-size: 16px;
+      border: 2px solid #f0ebe3;
+      border-radius: 50px;
+      outline: none;
+      text-align: right;
+      transition: border-color 0.3s ease;
+    }
+
+    .search-input:focus {
+      border-color: #d2691e;
+      box-shadow: 0 0 0 3px rgba(210, 105, 30, 0.1);
+    }
+
+    .filter-buttons {
+      display: flex;
+      gap: 15px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .filter-btn {
+      background: white;
+      color: #d2691e;
+      padding: 12px 30px;
+      border: 2px solid #d2691e;
+      border-radius: 50px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 2px 8px rgba(210, 105, 30, 0.1);
+    }
+
+    .filter-btn:hover,
+    .filter-btn.active {
+      background: linear-gradient(135deg, #d2691e 0%, #cd853f 100%);
+      color: white;
+      box-shadow: 0 4px 15px rgba(210, 105, 30, 0.3);
+    }
+
+    .destinations-grid {
+      display: grid;
+      display: -ms-grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      -ms-grid-columns: 1fr 30px 1fr 30px 1fr;
+    }
+
+    @supports not (display: grid) {
+      .destinations-grid {
+        display: flex;
+        flex-wrap: wrap;
+        margin: -15px;
+      }
+      .destination-card {
+        flex: 1 1 300px;
+        margin: 15px;
+      }
+    }
+
+    .destination-card {
+      background: white;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(139, 69, 19, 0.1);
+      transition: all 0.3s ease;
+      cursor: pointer;
+      border: 1px solid #f0ebe3;
+    }
+
+    .destination-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 20px 50px rgba(210, 105, 30, 0.25);
+      border-color: #d2691e;
+    }
+
+    .card-image {
+      width: 100%;
+      height: 250px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 100px;
+    }
+
+    .card-body {
+      padding: 25px;
+    }
+
+    .card-title {
+      font-size: 24px;
+      font-weight: bold;
+      margin-bottom: 10px;
+      color: #2c1810;
+    }
+
+    .card-country {
+      font-size: 16px;
+      color: #6b5444;
+      margin-bottom: 15px;
+    }
+
+    .card-description {
+      font-size: 15px;
+      color: #4a3828;
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+
+    .card-tags {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+
+    .tag {
+      background: #faf8f5;
+      color: #6b5444;
+      padding: 5px 15px;
+      border-radius: 20px;
+      font-size: 13px;
+    }
+
+    .btn-view-details {
+      background: linear-gradient(135deg, #d2691e 0%, #cd853f 100%);
+      color: white;
+      padding: 12px 30px;
+      border: none;
+      border-radius: 25px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      width: 100%;
+      box-shadow: 0 4px 15px rgba(210, 105, 30, 0.3);
+    }
+
+    .btn-view-details:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 20px rgba(210, 105, 30, 0.4);
+    }
+
+    /* Modal تفاصيل الوجهة */
+    .modal {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.8);
+      z-index: 1000;
+      overflow-y: auto;
+      padding: 20px;
+    }
+
+    .modal.active {
+      display: block;
+    }
+
+    .modal-content {
+      background: white;
+      border-radius: 15px;
+      max-width: 600px;
+      width: 100%;
+      margin: 40px auto;
+      position: relative;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+    }
+
+    .modal-header {
+      position: relative;
+    }
+
+    .modal-image {
+      width: 100%;
+      height: 200px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 80px;
+      border-radius: 15px 15px 0 0;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 15px;
+      left: 15px;
+      background: rgba(255, 255, 255, 0.95);
+      color: #d2691e;
+      width: 45px;
+      height: 45px;
+      border-radius: 50%;
+      border: 2px solid #d2691e;
+      font-size: 28px;
+      font-weight: bold;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+      line-height: 1;
+      transition: all 0.3s ease;
+      z-index: 10;
+    }
+
+    .modal-close:hover {
+      background: #d2691e;
+      color: white;
+      transform: scale(1.1);
+    }
+
+    .modal-body {
+      padding: 25px 30px;
+    }
+
+    .modal-title {
+      font-size: 28px;
+      font-weight: bold;
+      margin-bottom: 8px;
+      color: #2c1810;
+    }
+
+    .modal-country {
+      font-size: 18px;
+      color: #6b5444;
+      margin-bottom: 15px;
+    }
+
+    .modal-description {
+      font-size: 15px;
+      line-height: 1.7;
+      color: #4a3828;
+      margin-bottom: 20px;
+    }
+
+    .modal-info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .info-item {
+      background: #faf8f5;
+      padding: 12px;
+      border-radius: 8px;
+    }
+
+    .info-label {
+      font-size: 12px;
+      color: #6b5444;
+      margin-bottom: 4px;
+    }
+
+    .info-value {
+      font-size: 14px;
+      font-weight: bold;
+      color: #2c1810;
+    }
+
+    /* صفحة عن الموقع */
+    .about-section {
+      background: white;
+      border-radius: 20px;
+      padding: 60px 40px;
+      box-shadow: 0 10px 30px rgba(139, 69, 19, 0.1);
+      margin-bottom: 40px;
+      border: 1px solid #f0ebe3;
+    }
+
+    .about-title {
+      font-size: 42px;
+      font-weight: bold;
+      margin-bottom: 30px;
+      color: #d2691e;
+      text-align: center;
+    }
+
+    .about-content {
+      font-size: 18px;
+      line-height: 1.8;
+      color: #4a3828;
+      margin-bottom: 20px;
+    }
+
+    .about-content p {
+      margin-bottom: 20px;
+    }
+
+    .team-section {
+      margin-top: 60px;
+    }
+
+    .team-title {
+      font-size: 32px;
+      font-weight: bold;
+      margin-bottom: 40px;
+      text-align: center;
+      color: #2c1810;
+    }
+
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    .team-card {
+      background: white;
+      padding: 40px 30px;
+      border-radius: 20px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(139, 69, 19, 0.1);
+      transition: all 0.3s ease;
+      border: 1px solid #f0ebe3;
+    }
+
+    .team-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 20px 50px rgba(210, 105, 30, 0.2);
+      border-color: #d2691e;
+    }
+
+    .team-icon {
+      font-size: 80px;
+      margin-bottom: 20px;
+    }
+
+    .team-name {
+      font-size: 24px;
+      font-weight: bold;
+      margin-bottom: 10px;
+      color: #2c1810;
+    }
+
+    .team-role {
+      font-size: 16px;
+      color: #d2691e;
+      font-weight: 600;
+    }
+
+    /* صفحة التواصل */
+    .contact-section {
+      background: white;
+      border-radius: 20px;
+      padding: 60px 40px;
+      max-width: 800px;
+      margin: 0 auto;
+      box-shadow: 0 10px 30px rgba(139, 69, 19, 0.1);
+      border: 1px solid #f0ebe3;
+    }
+
+    .contact-title {
+      font-size: 42px;
+      font-weight: bold;
+      margin-bottom: 20px;
+      color: #d2691e;
+      text-align: center;
+    }
+
+    .contact-subtitle {
+      font-size: 18px;
+      color: #6b5444;
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .form-group {
+      margin-bottom: 25px;
+    }
+
+    .form-label {
+      display: block;
+      margin-bottom: 10px;
+      font-weight: 600;
+      color: #2c1810;
+      font-size: 16px;
+    }
+
+    .form-input,
+    .form-textarea {
+      width: 100%;
+      padding: 15px 20px;
+      border: 2px solid #f0ebe3;
+      border-radius: 10px;
+      font-size: 16px;
+      outline: none;
+      transition: border-color 0.3s ease;
+      font-family: inherit;
+    }
+
+    .form-input:focus,
+    .form-textarea:focus {
+      border-color: #d2691e;
+      box-shadow: 0 0 0 3px rgba(210, 105, 30, 0.1);
+    }
+
+    .form-textarea {
+      resize: vertical;
+      min-height: 150px;
+    }
+
+    .btn-submit {
+      width: 100%;
+      background: linear-gradient(135deg, #d2691e 0%, #cd853f 100%);
+      color: white;
+      padding: 18px;
+      border: none;
+      border-radius: 10px;
+      font-size: 20px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 15px rgba(210, 105, 30, 0.3);
+    }
+
+    .btn-submit:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 25px rgba(210, 105, 30, 0.4);
+    }
+
+    .success-message {
+      display: none;
+      background: #48bb78;
+      color: white;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+      margin-bottom: 25px;
+      font-size: 18px;
+    }
+
+    .success-message.active {
+      display: block;
+    }
+
+    .contact-info {
+      margin-top: 50px;
+      padding-top: 40px;
+      border-top: 2px solid #f0ebe3;
+    }
+
+    .contact-info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 30px;
+      text-align: center;
+    }
+
+    .contact-info-item {
+      padding: 20px 10px;
+    }
+
+    .contact-info-icon {
+      font-size: 50px;
+      margin-bottom: 15px;
+    }
+
+    .contact-info-text {
+      font-size: 16px;
+      color: #4a3828;
+      word-break: break-word;
+    }
+
+    /* Footer */
+    .footer {
+      background: #8b4513;
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+      margin-top: 60px;
+    }
+
+    .footer-content {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .footer-text {
+      font-size: 16px;
+      margin-bottom: 20px;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 30px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+
+    .footer-link {
+      color: white;
+      text-decoration: none;
+      font-size: 16px;
+      transition: opacity 0.3s ease;
+      cursor: pointer;
+    }
+
+    .footer-link:hover {
+      opacity: 0.7;
+    }
+
+    .no-results {
+      text-align: center;
+      padding: 60px 20px;
+      font-size: 24px;
+      color: #6b5444;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .navbar-container {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .navbar-menu {
+        justify-content: center;
+        gap: 20px;
+      }
+
+      .navbar-menu li a {
+        font-size: 16px;
+      }
+
+      .hero-title {
+        font-size: 32px;
+      }
+
+      .hero-subtitle {
+        font-size: 18px;
+      }
+
+      .section-title {
+        font-size: 32px;
+      }
+
+      .about-section,
+      .contact-section {
+        padding: 30px 20px;
+      }
+
+      .modal-image {
+        height: 250px;
+        font-size: 100px;
+      }
+
+      .modal-body {
+        padding: 25px 20px;
+      }
+
+      .modal-title {
+        font-size: 28px;
+      }
+
+      .destinations-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .features-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .team-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero-title {
+        font-size: 26px;
+      }
+
+      .hero-subtitle {
+        font-size: 16px;
+      }
+
+      .navbar-brand {
+        font-size: 22px;
+      }
+
+      .section-title {
+        font-size: 26px;
+      }
+
+      .about-title,
+      .contact-title {
+        font-size: 32px;
+      }
+    }
+
+    /* تحسينات إضافية */
+    .hidden {
+      display: none !important;
+    }
+  </style>
+  <style>@view-transition { navigation: auto; }</style>
+  <script src="/_sdk/data_sdk.js" type="text/javascript"></script>
+  <script src="https://cdn.tailwindcss.com" type="text/javascript"></script>
+ </head>
+ <body><!-- Navigation Bar -->
+  <nav class="navbar">
+   <div class="navbar-container"><a class="navbar-brand" id="navBrand">✈️ دليل سياحي عالمي</a>
+    <ul class="navbar-menu">
+     <li><a class="nav-link active" data-page="home">الرئيسية</a></li>
+     <li><a class="nav-link" data-page="destinations">الوجهات</a></li>
+     <li><a class="nav-link" data-page="about">عن الموقع</a></li>
+     <li><a class="nav-link" data-page="contact">تواصل معنا</a></li>
+    </ul>
+   </div>
+  </nav><!-- Main Content -->
+  <main class="main-content" id="mainContent"><!-- سيتم تحميل المحتوى هنا ديناميكياً -->
+  </main><!-- Footer -->
+  <footer class="footer">
+   <div class="footer-content">
+    <p class="footer-text">© 2025 دليل سياحي عالمي - جميع الحقوق محفوظة</p>
+    <div class="footer-links"><a class="footer-link" data-page="home">الرئيسية</a> <a class="footer-link" data-page="destinations">الوجهات</a> <a class="footer-link" data-page="about">عن الموقع</a> <a class="footer-link" data-page="contact">تواصل معنا</a>
+    </div>
+    <p class="footer-text">صنع بحب للمسافرين حول العالم</p>
+   </div>
+  </footer><!-- Modal تفاصيل الوجهة -->
+  <div id="destinationModal" class="modal">
+   <div class="modal-content">
+    <div class="modal-header">
+     <div id="modalImage" class="modal-image"></div><button id="modalClose" class="modal-close">×</button>
+    </div>
+    <div class="modal-body">
+     <h2 id="modalTitle" class="modal-title"></h2>
+     <p id="modalCountry" class="modal-country"></p>
+     <div id="modalTags" class="card-tags"></div>
+     <p id="modalDescription" class="modal-description"></p>
+     <div class="modal-info-grid">
+      <div class="info-item">
+       <div class="info-label">
+        أفضل وقت للزيارة
+       </div>
+       <div class="info-value" id="modalBestTime"></div>
+      </div>
+      <div class="info-item">
+       <div class="info-label">
+        التكلفة التقريبية
+       </div>
+       <div class="info-value" id="modalCost"></div>
+      </div>
+      <div class="info-item">
+       <div class="info-label">
+        المدة المقترحة
+       </div>
+       <div class="info-value" id="modalDuration"></div>
+      </div>
+      <div class="info-item">
+       <div class="info-label">
+        اللغة الرسمية
+       </div>
+       <div class="info-value" id="modalLanguage"></div>
+      </div>
+     </div>
+    </div>
+   </div>
+  </div>
+  <script>
+    // بيانات الوجهات السياحية
+    const destinations = [
+      {
+        id: 1,
+        name: "باريس",
+        country: "فرنسا",
+        emoji: "🇫🇷",
+        type: "تاريخية",
+        description: "مدينة الحب والفن موطن برج ايفل الشهير ومتحف اللوفر الذي يضم اشهر اللوحات الفنية في العالم تتميز بمقاهيها الساحرة وشوارعها الرومانسية المرصوفة بالحصى وتعد وجهة مثالية للازواج وعشاق الفن والثقافة",
+        bestTime: "ابريل - يونيو",
+        cost: "متوسطة الى مرتفعة",
+        duration: "5-7 ايام",
+        language: "الفرنسية",
+        gradient: "linear-gradient(135deg, #667eea 0%, #764ba2 100%)"
+      },
+      {
+        id: 2,
+        name: "القاهرة",
+        country: "مصر",
+        emoji: "🇪🇬",
+        type: "تاريخية",
+        description: "عاصمة مصر ومدينة الالف مئذنة تحتضن اهرامات الجيزة الشهيرة وابو الهول وهي من عجائب الدنيا السبع القديمة تتميز بتاريخها العريق الذي يمتد لاكثر من 7000 عام والمتحف المصري الذي يضم كنوز توت عنخ آمون",
+        bestTime: "اكتوبر - ابريل",
+        cost: "منخفضة",
+        duration: "4-6 ايام",
+        language: "العربية",
+        gradient: "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)"
+      },
+      {
+        id: 3,
+        name: "طوكيو",
+        country: "اليابان",
+        emoji: "🇯🇵",
+        type: "حديثة",
+        description: "عاصمة اليابان ومركز التكنولوجيا والابتكار تجمع بشكل مذهل بين الحداثة الفائقة والتقاليد اليابانية العريقة تشتهر بناطحات السحاب والمعابد التاريخية وحدائقها الخلابة والمطبخ الياباني الاصيل",
+        bestTime: "مارس - مايو وسبتمبر - نوفمبر",
+        cost: "مرتفعة",
+        duration: "6-8 ايام",
+        language: "اليابانية",
+        gradient: "linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)"
+      },
+      {
+        id: 4,
+        name: "لندن",
+        country: "المملكة المتحدة",
+        emoji: "🇬🇧",
+        type: "تاريخية",
+        description: "عاصمة المملكة المتحدة ومدينة الضباب الشهيرة تتميز بمعالمها التاريخية مثل ساعة بيج بن وقصر باكنغهام وبرج لندن تضم افضل المتاحف العالمية مثل المتحف البريطاني والمعرض الوطني",
+        bestTime: "مايو - سبتمبر",
+        cost: "مرتفعة",
+        duration: "5-7 ايام",
+        language: "الانجليزية",
+        gradient: "linear-gradient(135deg, #fa709a 0%, #fee140 100%)"
+      },
+      {
+        id: 5,
+        name: "دبي",
+        country: "الامارات العربية المتحدة",
+        emoji: "🇦🇪",
+        type: "حديثة",
+        description: "مدينة المستقبل والفخامة تضم اطول برج في العالم برج خليفة واكبر مول للتسوق وجزر اصطناعية مذهلة تجمع بين الاصالة العربية والحداثة العصرية وتعد مركزا عالميا للتسوق والترفيه",
+        bestTime: "نوفمبر - مارس",
+        cost: "مرتفعة",
+        duration: "4-6 ايام",
+        language: "العربية والانجليزية",
+        gradient: "linear-gradient(135deg, #fbc2eb 0%, #a6c1ee 100%)"
+      },
+      {
+        id: 6,
+        name: "جزر المالديف",
+        country: "المالديف",
+        emoji: "🇲🇻",
+        type: "بحرية",
+        description: "جنة استوائية على الارض تتالف من 1200 جزيرة مرجانية بمياهها الفيروزية الصافية وشواطئها البيضاء الناعمة وجهة مثالية لشهر العسل والغوص والاسترخاء في منتجعات فاخرة على الماء",
+        bestTime: "نوفمبر - ابريل",
+        cost: "مرتفعة جدا",
+        duration: "5-7 ايام",
+        language: "الديفيهي والانجليزية",
+        gradient: "linear-gradient(135deg, #84fab0 0%, #8fd3f4 100%)"
+      },
+      {
+        id: 7,
+        name: "روما",
+        country: "ايطاليا",
+        emoji: "🏟️",
+        type: "تاريخية",
+        description: "المدينة الخالدة وعاصمة الامبراطورية الرومانية القديمة تضم الكولوسيوم والفاتيكان ونافورة تريفي الشهيرة كل زاوية فيها تحكي قصة تاريخية وتشتهر بمطبخها الايطالي الاصيل",
+        bestTime: "ابريل - يونيو وسبتمبر - اكتوبر",
+        cost: "متوسطة",
+        duration: "4-6 ايام",
+        language: "الايطالية",
+        gradient: "linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%)"
+      },
+      {
+        id: 8,
+        name: "سيدني",
+        country: "استراليا",
+        emoji: "🦘",
+        type: "بحرية",
+        description: "اكبر مدن استراليا واجملها تشتهر بدار الاوبرا الايقونية وجسر الميناء تجمع بين الشواطئ الذهبية والحياة البرية الفريدة والحدائق الاستوائية الخلابة مدينة نابضة بالحياة والانشطة",
+        bestTime: "سبتمبر - نوفمبر ومارس - مايو",
+        cost: "مرتفعة",
+        duration: "5-7 ايام",
+        language: "الانجليزية",
+        gradient: "linear-gradient(135deg, #a8edea 0%, #fed6e3 100%)"
+      },
+      {
+        id: 9,
+        name: "كابادوكيا",
+        country: "تركيا",
+        emoji: "🎈",
+        type: "طبيعية",
+        description: "منطقة خيالية بتشكيلاتها الصخرية الفريدة والمداخن الصخرية تشتهر برحلات المناطيد الساحرة عند الفجر تضم مدنا تحت الارض ومنازل محفورة في الصخور وتعد من اكثر المناطق سحرا في العالم",
+        bestTime: "ابريل - يونيو وسبتمبر - اكتوبر",
+        cost: "متوسطة",
+        duration: "3-5 ايام",
+        language: "التركية",
+        gradient: "linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%)"
+      },
+      {
+        id: 10,
+        name: "سويسرا",
+        country: "سويسرا",
+        emoji: "⛰️",
+        type: "طبيعية",
+        description: "بلد جبال الالب الخلابة والبحيرات الزرقاء الصافية تجمع بين الطبيعة الساحرة والقرى التقليدية الجميلة وجهة مثالية للتزلج والمشي في الجبال وزيارة المدن التاريخية مثل زيورخ وجنيف",
+        bestTime: "يونيو - سبتمبر صيف وديسمبر - مارس تزلج",
+        cost: "مرتفعة جدا",
+        duration: "7-10 ايام",
+        language: "الالمانية والفرنسية والايطالية",
+        gradient: "linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%)"
+      },
+      {
+        id: 11,
+        name: "بالي",
+        country: "اندونيسيا",
+        emoji: "🌺",
+        type: "طبيعية",
+        description: "جزيرة الالهة الاندونيسية تجمع بين المعابد الهندوسية الرائعة وحقول الارز الخضراء والشواطئ الاستوائية وجهة مثالية لليوغا والاسترخاء واكتشاف الثقافة البالينية الفريدة",
+        bestTime: "ابريل - اكتوبر",
+        cost: "منخفضة الى متوسطة",
+        duration: "7-10 ايام",
+        language: "الاندونيسية",
+        gradient: "linear-gradient(135deg, #ffeaa7 0%, #fab1a0 100%)"
+      },
+      {
+        id: 12,
+        name: "نيويورك",
+        country: "الولايات المتحدة",
+        emoji: "🗽",
+        type: "حديثة",
+        description: "المدينة التي لا تنام وعاصمة العالم الثقافية تضم تمثال الحرية وسنترال بارك وتايمز سكوير وبرودواي مدينة الاحلام والفرص تجمع ثقافات العالم وتقدم تجارب لا تنسى في الفن والطعام والترفيه",
+        bestTime: "ابريل - يونيو وسبتمبر - نوفمبر",
+        cost: "مرتفعة جدا",
+        duration: "5-7 ايام",
+        language: "الانجليزية",
+        gradient: "linear-gradient(135deg, #fdcbf1 0%, #e6dee9 100%)"
+      },
+      {
+        id: 13,
+        name: "برشلونة",
+        country: "اسبانيا",
+        emoji: "🇪🇸",
+        type: "تاريخية",
+        description: "عاصمة كاتالونيا وموطن العمارة الفريدة لغاودي تشتهر بكاتدرائية العائلة المقدسة وبارك غويل والشواطئ الرملية الذهبية مدينة نابضة بالحياة تجمع بين الفن والثقافة والطعام الاسباني الشهي",
+        bestTime: "مايو - يونيو وسبتمبر - اكتوبر",
+        cost: "متوسطة",
+        duration: "4-6 ايام",
+        language: "الاسبانية والكاتالانية",
+        gradient: "linear-gradient(135deg, #ff6b6b 0%, #feca57 100%)"
+      },
+      {
+        id: 14,
+        name: "سنغافورة",
+        country: "سنغافورة",
+        emoji: "🇸🇬",
+        type: "حديثة",
+        description: "دولة المدينة الاسيوية الحديثة تجمع بين ناطحات السحاب المستقبلية والحدائق الاستوائية الخضراء تشتهر بالنظافة والتنظيم وتنوع المأكولات الاسيوية وحدائق الخليج الخيالية",
+        bestTime: "فبراير - ابريل",
+        cost: "مرتفعة",
+        duration: "3-5 ايام",
+        language: "الانجليزية والصينية والمالاوية",
+        gradient: "linear-gradient(135deg, #00d2ff 0%, #3a7bd5 100%)"
+      },
+      {
+        id: 15,
+        name: "ريو دي جانيرو",
+        country: "البرازيل",
+        emoji: "🇧🇷",
+        type: "بحرية",
+        description: "المدينة الساحرة على شاطئ الاطلسي موطن تمثال المسيح الفادي الشهير وشواطئ كوباكابانا وايبانيما الذهبية تتميز بالكرنفال السنوي الاسطوري والموسيقى والرقص البرازيلي الحماسي",
+        bestTime: "ديسمبر - مارس",
+        cost: "متوسطة",
+        duration: "5-7 ايام",
+        language: "البرتغالية",
+        gradient: "linear-gradient(135deg, #f7971e 0%, #ffd200 100%)"
+      },
+      {
+        id: 16,
+        name: "امستردام",
+        country: "هولندا",
+        emoji: "🇳🇱",
+        type: "تاريخية",
+        description: "مدينة القنوات المائية والدراجات الهوائية تشتهر بمتاحفها العالمية مثل متحف فان جوخ ومنزل آن فرانك وحقول التوليب الملونة مدينة ليبرالية ومتسامحة بهندستها المعمارية الجميلة",
+        bestTime: "ابريل - مايو وسبتمبر - نوفمبر",
+        cost: "مرتفعة",
+        duration: "3-5 ايام",
+        language: "الهولندية والانجليزية",
+        gradient: "linear-gradient(135deg, #ff7eb3 0%, #ff758c 100%)"
+      },
+      {
+        id: 17,
+        name: "كيب تاون",
+        country: "جنوب افريقيا",
+        emoji: "🇿🇦",
+        type: "طبيعية",
+        description: "جوهرة افريقيا على المحيط الاطلسي تقع عند سفح جبل الطاولة الشهير تجمع بين الشواطئ الخلابة ومزارع العنب والحياة البرية الافريقية وجهة مثالية لمحبي الطبيعة والمغامرات",
+        bestTime: "نوفمبر - مارس",
+        cost: "متوسطة",
+        duration: "5-7 ايام",
+        language: "الانجليزية والافريقانية",
+        gradient: "linear-gradient(135deg, #43cea2 0%, #185a9d 100%)"
+      },
+      {
+        id: 18,
+        name: "البتراء",
+        country: "الاردن",
+        emoji: "🇯🇴",
+        type: "تاريخية",
+        description: "المدينة الوردية المنحوتة في الصخر من عجائب الدنيا السبع الجديدة تاريخ نبطي عريق يعود لاكثر من 2000 عام الخزنة الشهيرة والممرات الصخرية الضيقة تجربة سياحية لا تنسى",
+        bestTime: "مارس - مايو وسبتمبر - نوفمبر",
+        cost: "منخفضة الى متوسطة",
+        duration: "2-3 ايام",
+        language: "العربية والانجليزية",
+        gradient: "linear-gradient(135deg, #d66d75 0%, #e29587 100%)"
+      },
+      {
+        id: 19,
+        name: "كوالالمبور",
+        country: "ماليزيا",
+        emoji: "🇲🇾",
+        type: "حديثة",
+        description: "عاصمة ماليزيا الحديثة موطن برجي بتروناس التوأم الشهيرين تجمع بين الثقافات الاسيوية المتنوعة والاسواق التقليدية والمراكز التجارية الحديثة ومطبخ ماليزي غني ومتنوع",
+        bestTime: "مايو - يوليو وديسمبر - فبراير",
+        cost: "منخفضة الى متوسطة",
+        duration: "3-5 ايام",
+        language: "المالاوية والانجليزية",
+        gradient: "linear-gradient(135deg, #fa8bff 0%, #2bd2ff 100%)"
+      },
+      {
+        id: 20,
+        name: "البندقية",
+        country: "ايطاليا",
+        emoji: "🇮🇹",
+        type: "تاريخية",
+        description: "المدينة العائمة الساحرة مبنية على 118 جزيرة صغيرة مرتبطة بالقنوات المائية والجسور تشتهر بجولات الجندول الرومانسية وساحة سان ماركو وقصورها التاريخية الفخمة مدينة فريدة لا مثيل لها",
+        bestTime: "ابريل - يونيو وسبتمبر - اكتوبر",
+        cost: "مرتفعة",
+        duration: "3-4 ايام",
+        language: "الايطالية",
+        gradient: "linear-gradient(135deg, #89f7fe 0%, #66a6ff 100%)"
+      }
+    ];
+
+    // متغيرات عامة
+    let currentPage = 'home';
+    let currentFilter = 'الكل';
+
+    // عناصر DOM
+    const mainContent = document.getElementById('mainContent');
+    const modal = document.getElementById('destinationModal');
+    const modalClose = document.getElementById('modalClose');
+
+    // التنقل بين الصفحات
+    function navigateTo(page) {
+      currentPage = page;
+      
+      // تحديث الروابط النشطة
+      document.querySelectorAll('.nav-link, .footer-link').forEach(link => {
+        link.classList.remove('active');
+        if (link.dataset.page === page) {
+          link.classList.add('active');
+        }
+      });
+
+      // تحميل المحتوى المناسب
+      switch(page) {
+        case 'home':
+          loadHomePage();
+          break;
+        case 'destinations':
+          loadDestinationsPage();
+          break;
+        case 'about':
+          loadAboutPage();
+          break;
+        case 'contact':
+          loadContactPage();
+          break;
+      }
+
+      // Scroll to top
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // صفحة الرئيسية
+    function loadHomePage() {
+      mainContent.innerHTML = `
+        <div class="hero-section">
+          <h1 class="hero-title" id="heroTitle">مرحباً بك في دليلك السياحي العالمي ✈️</h1>
+          <p class="hero-subtitle" id="heroSubtitle">اكتشف أجمل الوجهات السياحية حول العالم واستمتع برحلة لا تُنسى</p>
+          <div class="hero-buttons">
+            <button class="btn-primary" data-page="destinations">استكشف الوجهات</button>
+            <button class="btn-secondary" data-page="contact">تواصل معنا</button>
+          </div>
+        </div>
+
+        <div class="container">
+          <div class="features-section">
+            <h2 class="section-title">لماذا تختارنا؟</h2>
+            <div class="features-grid">
+              <div class="feature-card">
+                <div class="feature-icon">🌟</div>
+                <h3 class="feature-title">وجهات مميزة</h3>
+                <p class="feature-description">نقدم لك افضل الوجهات السياحية المختارة بعناية من جميع انحاء العالم</p>
+              </div>
+              <div class="feature-card">
+                <div class="feature-icon">📸</div>
+                <h3 class="feature-title">معلومات شاملة</h3>
+                <p class="feature-description">معلومات مفصلة عن كل وجهة مع نصائح السفر وافضل الاوقات للزيارة</p>
+              </div>
+              <div class="feature-card">
+                <div class="feature-icon">💰</div>
+                <h3 class="feature-title">خطط مناسبة</h3>
+                <p class="feature-description">نساعدك في اختيار الوجهة المناسبة لميزانيتك ووقتك</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="features-section">
+            <h2 class="section-title">وجهات شائعة</h2>
+            <div class="destinations-grid" id="popularDestinations"></div>
+          </div>
+        </div>
+      `;
+
+      // عرض أول 6 وجهات كوجهات شائعة
+      const popularContainer = document.getElementById('popularDestinations');
+      destinations.slice(0, 6).forEach((dest) => {
+        const card = createDestinationCard(dest);
+        popularContainer.appendChild(card);
+      });
+
+      // إضافة event listeners للأزرار
+      document.querySelectorAll('[data-page]').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          e.preventDefault();
+          navigateTo(btn.dataset.page);
+        });
+      });
+    }
+
+    // صفحة الوجهات
+    function loadDestinationsPage() {
+      mainContent.innerHTML = `
+        <div class="container">
+          <h1 class="section-title">استكشف وجهاتنا السياحية</h1>
+          
+          <div class="search-filter-section">
+            <div class="search-box">
+              <input type="text" id="searchInput" class="search-input" placeholder="ابحث عن وجهة سياحية...">
+            </div>
+            
+            <div class="filter-buttons">
+              <button class="filter-btn active" data-filter="الكل">الكل</button>
+              <button class="filter-btn" data-filter="تاريخية">تاريخية</button>
+              <button class="filter-btn" data-filter="طبيعية">طبيعية</button>
+              <button class="filter-btn" data-filter="بحرية">بحرية</button>
+              <button class="filter-btn" data-filter="حديثة">حديثة</button>
+            </div>
+          </div>
+
+          <div class="destinations-grid" id="destinationsGrid"></div>
+        </div>
+      `;
+
+      displayDestinations(destinations);
+      setupDestinationsFilters();
+    }
+
+    // عرض الوجهات
+    function displayDestinations(list) {
+      const container = document.getElementById('destinationsGrid');
+      
+      if (!container) return;
+
+      if (list.length === 0) {
+        container.innerHTML = '<div class="no-results">😔 لم يتم ��لعثور على نتائج مطابقة</div>';
+        return;
+      }
+
+      container.innerHTML = '';
+      list.forEach((dest) => {
+        const card = createDestinationCard(dest);
+        container.appendChild(card);
+      });
+    }
+
+    // إنشاء كارت وجهة
+    function createDestinationCard(dest) {
+      const card = document.createElement('div');
+      card.className = 'destination-card';
+      card.innerHTML = `
+        <div class="card-image" style="background: ${dest.gradient};">
+          ${dest.emoji}
+        </div>
+        <div class="card-body">
+          <h3 class="card-title">${dest.name}</h3>
+          <p class="card-country">📍 ${dest.country}</p>
+          <div class="card-tags">
+            <span class="tag">${dest.type}</span>
+            <span class="tag">${dest.cost}</span>
+          </div>
+          <p class="card-description">${dest.description.substring(0, 120)}...</p>
+          <button class="btn-view-details" data-id="${dest.id}">عرض التفاصيل الكاملة</button>
+        </div>
+      `;
+
+      card.querySelector('.btn-view-details').addEventListener('click', () => {
+        showDestinationDetails(dest);
+      });
+
+      return card;
+    }
+
+    // إعداد الفلاتر والبحث
+    function setupDestinationsFilters() {
+      const searchInput = document.getElementById('searchInput');
+      const filterButtons = document.querySelectorAll('.filter-btn');
+
+      if (!searchInput || !filterButtons.length) return;
+
+      // البحث
+      searchInput.addEventListener('input', (e) => {
+        const searchTerm = e.target.value.toLowerCase().trim();
+        filterDestinations(currentFilter, searchTerm);
+      });
+
+      // الفلاتر
+      filterButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          filterButtons.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          currentFilter = btn.dataset.filter;
+          filterDestinations(currentFilter, searchInput.value.toLowerCase().trim());
+        });
+      });
+    }
+
+    // تصفية الوجهات
+    function filterDestinations(type, searchTerm) {
+      let filtered = destinations;
+
+      // تصفية ��سب النوع
+      if (type !== 'الكل') {
+        filtered = filtered.filter(d => d.type === type);
+      }
+
+      // تصفية حسب البحث
+      if (searchTerm) {
+        filtered = filtered.filter(d => 
+          d.name.toLowerCase().includes(searchTerm) ||
+          d.country.toLowerCase().includes(searchTerm) ||
+          d.description.toLowerCase().includes(searchTerm)
+        );
+      }
+
+      displayDestinations(filtered);
+    }
+
+    // عرض تفاصيل الوجهة
+    function showDestinationDetails(dest) {
+      document.getElementById('modalImage').style.background = dest.gradient;
+      document.getElementById('modalImage').textContent = dest.emoji;
+      document.getElementById('modalTitle').textContent = dest.name;
+      document.getElementById('modalCountry').textContent = `📍 ${dest.country}`;
+      document.getElementById('modalDescription').textContent = dest.description;
+      document.getElementById('modalBestTime').textContent = dest.bestTime;
+      document.getElementById('modalCost').textContent = dest.cost;
+      document.getElementById('modalDuration').textContent = dest.duration;
+      document.getElementById('modalLanguage').textContent = dest.language;
+
+      const tagsContainer = document.getElementById('modalTags');
+      tagsContainer.innerHTML = `<span class="tag">${dest.type}</span>`;
+
+      modal.classList.add('active');
+    }
+
+    // إغلاق Modal
+    if (modalClose) {
+      modalClose.addEventListener('click', () => {
+        modal.classList.remove('active');
+      });
+    }
+
+    if (modal) {
+      modal.addEventListener('click', (e) => {
+        if (e.target === modal) {
+          modal.classList.remove('active');
+        }
+      });
+    }
+
+    // صفحة عن الموقع
+    function loadAboutPage() {
+      mainContent.innerHTML = `
+        <div class="container">
+          <div class="about-section">
+            <h1 class="about-title" id="aboutTitle">عن دليلك السياحي العالمي</h1>
+            <div class="about-content">
+              <p>
+                نحن فريق متحمس للسفر والاستكشاف نؤمن بان السفر هو افضل طريقة لفهم العالم والثقافات المختلفة 
+                موقعنا يهدف الى مساعدتك في اكتشاف اجمل الوجهات السياحية حول العالم وتخطيط رحلاتك بسهولة
+              </p>
+              <p>
+                نقدم لك معلومات شاملة ومحدثة عن مئات الوجهات السياحية بما في ذلك افضل الاوقات للزيارة 
+                والتكاليف المتوقعة ونصائح السفر العملية كل وجهة تم اختيارها بعناية من قبل خبراء السفر لدينا
+              </p>
+              <p>
+                رؤيتنا هي ان نكون المرجع الاول للمسافرين العرب في التخطيط لرحلاتهم ونسعى دائما لتقديم 
+                محتوى عالي الجودة يساعدك على اتخاذ قرارات سفر مستنيرة وممتعة
+              </p>
+            </div>
+
+            <div class="team-section">
+              <h2 class="team-title">فريق العمل</h2>
+              <div class="team-grid">
+                <div class="team-card">
+                  <div class="team-icon">👨‍💻</div>
+                  <h3 class="team-name">انس ابراهيم امين</h3>
+                  <p class="team-role">الرقم الأكاديمي: 2420167</p>
+                </div>
+                <div class="team-card">
+                  <div class="team-icon">👩‍💻</div>
+                  <h3 class="team-name">جني ياسر محمود</h3>
+                  <p class="team-role">الرقم الأكاديمي: 2420323</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // صفحة التواصل
+    function loadContactPage() {
+      mainContent.innerHTML = `
+        <div class="container">
+          <div class="contact-section">
+            <h1 class="contact-title" id="contactTitle">تواصل معنا</h1>
+            <p class="contact-subtitle">نحن هنا للاجابة على جميع استفساراتك ومساعدتك في التخطيط لرحلتك القادمة</p>
+            
+            <div id="successMessage" class="success-message">
+              ✅ شكر�� لتواصلك معنا تم ارسال رسالتك بنجاح وسنرد عليك في اقرب وقت ممكن
+            </div>
+
+            <form id="contactForm">
+              <div class="form-group">
+                <label for="name" class="form-label">الاسم الكامل *</label>
+                <input type="text" id="name" class="form-input" required>
+              </div>
+              
+              <div class="form-group">
+                <label for="email" class="form-label">البريد الإلكتروني *</label>
+                <input type="email" id="email" class="form-input" required>
+              </div>
+              
+              <div class="form-group">
+                <label for="phone" class="form-label">رقم الهاتف</label>
+                <input type="tel" id="phone" class="form-input">
+              </div>
+              
+              <div class="form-group">
+                <label for="subject" class="form-label">الموضوع *</label>
+                <input type="text" id="subject" class="form-input" required>
+              </div>
+              
+              <div class="form-group">
+                <label for="message" class="form-label">الرسالة *</label>
+                <textarea id="message" class="form-textarea" required></textarea>
+              </div>
+              
+              <button type="submit" class="btn-submit">إرسال الرسالة</button>
+            </form>
+
+            <div class="contact-info">
+              <div class="contact-info-grid">
+                <div class="contact-info-item">
+                  <div class="contact-info-icon">📧</div>
+                  <p class="contact-info-text">info@travelguide.com</p>
+                </div>
+                <div class="contact-info-item">
+                  <div class="contact-info-icon">📞</div>
+                  <p class="contact-info-text">+201061175715</p>
+                </div>
+                <div class="contact-info-item">
+                  <div class="contact-info-icon">📍</div>
+                  <p class="contact-info-text">مصر</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+
+      setupContactForm();
+    }
+
+    // إعداد نموذج التواصل
+    function setupContactForm() {
+      const form = document.getElementById('contactForm');
+      const successMessage = document.getElementById('successMessage');
+
+      if (!form || !successMessage) return;
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+
+        const name = document.getElementById('name').value.trim();
+        const email = document.getElementById('email').value.trim();
+        const message = document.getElementById('message').value.trim();
+
+        if (name && email && message) {
+          successMessage.classList.add('active');
+          form.reset();
+
+          setTimeout(() => {
+            successMessage.classList.remove('active');
+          }, 5000);
+        }
+      });
+    }
+
+    // Event Listeners ل��روابط
+    document.querySelectorAll('.nav-link, .footer-link').forEach(link => {
+      link.addEventListener('click', (e) => {
+        e.preventDefault();
+        const page = link.dataset.page || 'home';
+        navigateTo(page);
+      });
+    });
+
+    // Event Listener للشعا��
+    const navBrand = document.getElementById('navBrand');
+    if (navBrand) {
+      navBrand.addEventListener('click', (e) => {
+        e.preventDefault();
+        navigateTo('home');
+      });
+    }
+
+    // Element SDK Configuration
+    const defaultConfig = {
+      site_title: "دليل سياحي عالمي",
+      site_tagline: "اكتشف العالم معنا",
+      home_welcome: "مرحبا بك في دليلك السياحي العالمي ✈️",
+      home_description: "اكتشف اجمل الوجهات السياحية حول العالم واستمتع برحلة لا تنسى",
+      about_title: "عن دليلك السياحي العالمي",
+      contact_title: "تواصل معنا",
+      background_color: "#8b4513",
+      surface_color: "#ffffff",
+      text_color: "#2c1810",
+      primary_action_color: "#d2691e",
+      secondary_color: "#faf8f5"
+    };
+
+    async function onConfigChange(config) {
+      // تحديث النصوص
+      const navBrand = document.getElementById('navBrand');
+      if (navBrand) {
+        navBrand.textContent = `✈️ ${config.site_title || defaultConfig.site_title}`;
+      }
+
+      const heroTitle = document.getElementById('heroTitle');
+      if (heroTitle) {
+        heroTitle.textContent = config.home_welcome || defaultConfig.home_welcome;
+      }
+
+      const heroSubtitle = document.getElementById('heroSubtitle');
+      if (heroSubtitle) {
+        heroSubtitle.textContent = config.home_description || defaultConfig.home_description;
+      }
+
+      const aboutTitle = document.getElementById('aboutTitle');
+      if (aboutTitle) {
+        aboutTitle.textContent = config.about_title || defaultConfig.about_title;
+      }
+
+      const contactTitle = document.getElementById('contactTitle');
+      if (contactTitle) {
+        contactTitle.textContent = config.contact_title || defaultConfig.contact_title;
+      }
+
+      // تحديث الألوان
+      const backgroundColor = config.background_color || defaultConfig.background_color;
+      const surfaceColor = config.surface_color || defaultConfig.surface_color;
+      const textColor = config.text_color || defaultConfig.text_color;
+      const primaryActionColor = config.primary_action_color || defaultConfig.primary_action_color;
+      const secondaryColor = config.secondary_color || defaultConfig.secondary_color;
+
+      // تطبيق الألوان
+      const navbar = document.querySelector('.navbar');
+      if (navbar) {
+        navbar.style.background = `linear-gradient(135deg, ${backgroundColor} 0%, #a0522d 100%)`;
+        navbar.style.borderBottom = `2px solid ${primaryActionColor}`;
+      }
+      
+      const heroSection = document.querySelector('.hero-section');
+      if (heroSection) {
+        heroSection.style.background = `linear-gradient(135deg, ${backgroundColor} 0%, #cd853f 100%)`;
+        heroSection.style.boxShadow = `0 20px 60px rgba(139, 69, 19, 0.4)`;
+      }
+
+      document.querySelectorAll('.feature-card, .destination-card, .about-section, .contact-section, .team-card').forEach(el => {
+        el.style.background = surfaceColor;
+      });
+
+      document.querySelectorAll('.feature-title, .about-title, .contact-title, .section-title').forEach(el => {
+        el.style.color = primaryActionColor;
+      });
+
+      document.querySelectorAll('.btn-primary').forEach(el => {
+        el.style.background = `linear-gradient(135deg, ${primaryActionColor} 0%, #cd853f 100%)`;
+        el.style.color = 'white';
+        el.style.boxShadow = `0 4px 15px rgba(210, 105, 30, 0.5)`;
+      });
+
+      document.querySelectorAll('.btn-secondary').forEach(el => {
+        el.style.background = 'transparent';
+        el.style.borderColor = 'white';
+        el.style.color = 'white';
+      });
+
+      document.querySelectorAll('.btn-view-details, .btn-submit').forEach(el => {
+        el.style.background = `linear-gradient(135deg, ${primaryActionColor} 0%, #cd853f 100%)`;
+        el.style.boxShadow = `0 4px 15px rgba(210, 105, 30, 0.3)`;
+      });
+
+      document.querySelectorAll('.filter-btn.active').forEach(el => {
+        el.style.background = `linear-gradient(135deg, ${primaryActionColor} 0%, #cd853f 100%)`;
+        el.style.color = 'white';
+      });
+
+      document.querySelectorAll('.filter-btn:not(.active)').forEach(el => {
+        el.style.borderColor = primaryActionColor;
+        el.style.color = primaryActionColor;
+        el.style.background = 'white';
+      });
+
+      const footer = document.querySelector('.footer');
+      if (footer) {
+        footer.style.background = backgroundColor;
+      }
+    }
+
+    if (window.elementSdk) {
+      window.elementSdk.init({
+        defaultConfig,
+        onConfigChange,
+        mapToCapabilities: (config) => ({
+          recolorables: [
+            {
+              get: () => config.background_color || defaultConfig.background_color,
+              set: (value) => {
+                config.background_color = value;
+                window.elementSdk.setConfig({ background_color: value });
+              }
+            },
+            {
+              get: () => config.surface_color || defaultConfig.surface_color,
+              set: (value) => {
+                config.surface_color = value;
+                window.elementSdk.setConfig({ surface_color: value });
+              }
+            },
+            {
+              get: () => config.text_color || defaultConfig.text_color,
+              set: (value) => {
+                config.text_color = value;
+                window.elementSdk.setConfig({ text_color: value });
+              }
+            },
+            {
+              get: () => config.primary_action_color || defaultConfig.primary_action_color,
+              set: (value) => {
+                config.primary_action_color = value;
+                window.elementSdk.setConfig({ primary_action_color: value });
+              }
+            },
+            {
+              get: () => config.secondary_color || defaultConfig.secondary_color,
+              set: (value) => {
+                config.secondary_color = value;
+                window.elementSdk.setConfig({ secondary_color: value });
+              }
+            }
+          ],
+          borderables: [],
+          fontEditable: undefined,
+          fontSizeable: undefined
+        }),
+        mapToEditPanelValues: (config) => new Map([
+          ["site_title", config.site_title || defaultConfig.site_title],
+          ["site_tagline", config.site_tagline || defaultConfig.site_tagline],
+          ["home_welcome", config.home_welcome || defaultConfig.home_welcome],
+          ["home_description", config.home_description || defaultConfig.home_description],
+          ["about_title", config.about_title || defaultConfig.about_title],
+          ["contact_title", config.contact_title || defaultConfig.contact_title]
+        ])
+      });
+    }
+
+    // تحميل الصفحة الرئيسية مباشرة
+    loadHomePage();
+  </script>
+ <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9a1c1ebf010f7951',t:'MTc2MzY4NTQ2My4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
